@@ -1,0 +1,31 @@
+{
+	"geode": "5.0.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "yourname.layout-builder",
+	"name": "Layout Builder",
+	"version": "v1.0.0",
+	"developer": "yourname",
+	"description": "Auto-generates playable layouts in the editor: cube, ship, ball, UFO and wave sections with speed portals, pads and orbs.",
+	"tags": ["editor", "utility"],
+	"settings": {
+		"button-scale": {
+			"type": "float",
+			"name": "Editor button scale",
+			"description": "Size of the <cy>Layout</c> button in the editor.",
+			"default": 0.7,
+			"min": 0.3,
+			"max": 2.0
+		},
+		"remember-options": {
+			"type": "bool",
+			"name": "Remember last options",
+			"description": "Keep the difficulty, modes, length and start position you used last time.",
+			"default": true
+		}
+	}
+}
